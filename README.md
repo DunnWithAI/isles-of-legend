@@ -49,3 +49,7 @@ Swap the `claude.use('room')` and `claude.use('db')` calls for a thin client ove
 ## Controls
 
 WASD to move, Shift or double-tap W to sprint, Space to jump, F to fly (Creative), E for all blocks, B or right-click to place, Q or left-click to break, M for the map, J for quests, O for outfits, V for third-person view, H to go home, P for servers and friends, T to chat, N to toggle sound, and Esc to pause. Touch controls appear on phones and tablets.
+
+## Isles of Legend 2
+
+The sequel lives in [`isles-of-legend-2/`](isles-of-legend-2/). It is also a single `index.html` file and is hosted the same way. See its README.
